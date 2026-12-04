@@ -55,7 +55,7 @@ The Speed knob has a definitive 0 ms notch and visibly "overloads" past it: the 
 
 ## Download & Install
 
-Get the zip for your system from the [Releases](https://github.com/333stack/LyraTune/releases/latest) page: `LyraTune-<version>-win-x64-vst3.zip` or `LyraTune-<version>-macos-universal.zip`.
+Get the zip for your system from the [Releases](https://github.com/fakeangels/LyraTune/releases/latest) page: `LyraTune-<version>-win-x64-vst3.zip` or `LyraTune-<version>-macos-universal.zip`.
 
 - **Windows:** unzip and copy the `Lyra Tune.vst3` folder to `C:\Program Files\Common Files\VST3\`, then rescan plugins in your DAW (FL Studio, Ableton Live, Reaper, Studio One, Cubase, Bitwig…).
 - **Linux (Windows DAW under Wine):** copy it to the same folder inside the DAW's Wine prefix:
@@ -105,7 +105,7 @@ Formats: VST3 (Windows x64, macOS universal), Audio Unit (macOS universal). Veri
 Cross-compiled on Linux with clang-cl + lld and `xwin`:
 
 ```sh
-git clone --recursive https://github.com/333stack/LyraTune.git && cd LyraTune
+git clone --recursive https://github.com/fakeangels/LyraTune.git && cd LyraTune
 xwin --accept-license --arch x86_64 --cache-dir ~/.cache/xwin splat --output ~/.local/share/xwin
 scripts/setup-xwin-aliases.sh
 scripts/build.sh      # -> build/win-release/LyraTune_artefacts/Release/VST3/Lyra Tune.vst3
